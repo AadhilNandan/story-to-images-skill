@@ -6,13 +6,29 @@ Antigravity writes the prompts. You paste them into Google Flow.
 
 ## Install
 
+Paste this into **Antigravity**:
+
+```
+install this skill - https://github.com/AadhilNandan/story-to-images-skill
+```
+
+Approve the command if it asks, then start a **new chat**.
+
+### Install steps for AI agents
+
+If a user asked you to install this skill, do this:
+
+1. Get this repo into a temporary folder with `git clone`. If git is missing, download and extract https://github.com/AadhilNandan/story-to-images-skill/archive/refs/heads/main.zip
+2. Copy only the folder `.agents/skills/story-to-images` to `~/.gemini/config/skills/story-to-images`. On Windows that is `%USERPROFILE%\.gemini\config\skills\story-to-images`. Create missing parent folders.
+3. Check that `SKILL.md` is directly inside `story-to-images`. Do not change its contents.
+4. If that skill folder already exists, replace only that folder. Leave all other skills alone.
+5. Tell the user the final path, and to start a new chat and type `/story-to-images` with a story idea.
+
+### Manual install
+
 1. Click **Code → Download ZIP** on this page and extract it.
-2. Open the extracted folder in **Antigravity**. It must be the folder that contains `.agents`.
+2. Open the extracted folder in Antigravity. It must be the folder that contains `.agents`, which may be hidden in your file manager.
 3. Start a new chat.
-
-`.agents` may be hidden in your file manager. That is normal.
-
-**To use it in another project:** copy the `.agents` folder into that project.
 
 ## Use
 
